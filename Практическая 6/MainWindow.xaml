@@ -1,0 +1,48 @@
+﻿<Window x:Class="Практическая_6.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Практическая_6"
+        mc:Ignorable="d"
+      Title="Практическая 6" Height="430" Width="512" ResizeMode="NoResize">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Первая триада -->
+        <StackPanel Orientation="Horizontal" Margin="0,5,0,5">
+            <TextBox x:Name="tb_A1" Width="50" Margin="5"/>
+            <TextBox x:Name="tb_A2" Width="50" Margin="5"/>
+            <TextBox x:Name="tb_A3" Width="50" Margin="5"/>
+            <Button x:Name="btnIncreaseA" Content="A +10" Width="70" Margin="10,0,0,0" Click="btnIncreaseA_Click"/>
+            <Button x:Name="btnGenerate" Content="Заполнить" Width="110" Margin="10,0,0,0" Click="btnGenerate_Click"/>
+        </StackPanel>
+
+        <!-- Вторая триада -->
+        <StackPanel Orientation="Horizontal" Margin="0,5,0,5" Grid.Row="1">
+            <TextBox x:Name="tb_B1" Width="50" Margin="5"/>
+            <TextBox x:Name="tb_B2" Width="50" Margin="5"/>
+            <TextBox x:Name="tb_B3" Width="50" Margin="5"/>
+            <Button x:Name="btnIncreaseB" Content="B +10" Width="70" Margin="10,0,0,0" Click="btnIncreaseB_Click"/>
+        </StackPanel>
+
+        <!-- Кнопки управления -->
+        <StackPanel Orientation="Horizontal" Margin="0,10,0,10" Grid.Row="2">
+            <Button x:Name="btnCompare" Content="Сравнить" Width="100" Click="btnCompare_Click"/>
+            <Button x:Name="btnCompareDates" Content="Сравнить даты" Width="120" Margin="5,0,0,0" Click="btnCompareDates_Click"/>
+            <Button x:Name="btn_clear" Content="Очистить" Width="70" Margin="5,0,0,0" Click="btn_clear_Click"/>
+            <Button x:Name="btn_inf" Content="О программе" Width="90" Margin="5,0,0,0" Click="btn_inf_Click"/>
+            <Button x:Name="btn_exit" Content="Выход" Width="70" Margin="5,0,0,0" Click="btn_exit_Click"/>
+        </StackPanel>
+
+        <!-- Результат -->
+        <TextBlock x:Name="lblResult" Grid.Row="3" FontSize="16" 
+                   HorizontalAlignment="Center" VerticalAlignment="Center" 
+                   Text="Результат будет здесь"/>
+    </Grid>
+</Window>
